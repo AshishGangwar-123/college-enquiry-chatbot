@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RIMT Enquiry Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+  <div class="chat-wrapper">
+    <div class="chat-header">
+      <h2>RIMT College Enquiry Chatbot</h2>
+      <div class="status">● Online</div>
+    </div>
+
+    <div id="chat-box">
+      <div class="message bot-msg">
+        <span class="message-label">🤖 RIMT Bot</span>
+        Hello! Ask me anything about RIMT.
+      </div>
+    </div>
+
+    <div class="controls">
+      <input type="text" id="user-input" placeholder="Ask about RIMT College..." />
+      <button class="btn voice-btn" id="voice-btn" onclick="toggleRecording()">🎙️</button>
+      <button class="btn send-btn" onclick="sendMessage()">Send</button>
+    </div>
+
+    <div class="meta">Powered by Flask + Groq</div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
